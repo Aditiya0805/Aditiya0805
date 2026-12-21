@@ -1,28 +1,27 @@
-<!-- Header Wave Animasi -->
+<!-- Banner Salju & Natal Animasi -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Aditiya%20Pratama&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UI/UX%20Designer%20%E2%80%A2%20Software%20Engineer&descAlignY=58&descSize=20" width="100%" />
+  <img src="./snow-banner.svg" width="100%" alt="Aditiya Pratama Christmas Banner" />
 </div>
 
 <!-- Typing Animation -->
 <div align="center">
   <a href="https://github.com/Aditiya0805">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Aditiya+Pratama+%F0%9F%91%8B;UI%2FUX+Designer+%26+Full-Stack+Developer;Building+Web+%26+Mobile+Apps+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Informatics+Student+%7C+Open+to+Collaborate!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE68A&center=true&vCenter=true&width=650&lines=Merry+Christmas+%26+Happy+Coding!+%F0%9F%8E%84;Hi+there!+I'm+Aditiya+Pratama+%E2%9D%84%EF%B8%8F;UI%2FUX+Designer+%26+Full-Stack+Developer;Building+Web+%26+Mobile+Apps+from+Indonesia" alt="Typing SVG" />
   </a>
 </div>
 
 <div align="center">
   <a href="https://aditiya-pratama.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-aditiya--pratama.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-aditiya--pratama.vercel.app-166534?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:adityapratama2292@gmail.com">
-    <img src="https://img.shields.io/badge/Email-adityapratama2292@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-adityapratama2292@gmail.com-B91C1C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Aditiya0805&style=for-the-badge&color=0ea5e9" alt="Profile Views" />
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 🎄 About Me
 - 🎓 Undergraduate Informatics student based in **Bandar Lampung, Indonesia**.
 - 🎨 Focused on **UI/UX Design** (Figma, interactive prototyping) and **Full-Stack Web & Mobile Development**.
 - 🏆 Finalist at **INNOVATION 4 FORCE 2026** (UI/UX Competition) with **Sigapin**.
@@ -30,7 +29,7 @@
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### ❄️ Tech Stack & Tools
 
 **Frontend & Mobile**
 <p>
@@ -65,29 +64,16 @@
 
 ---
 
-### 🚀 Featured Projects
+### 🎁 Featured Projects
 - **[Inventra](https://inventrama.my.id)** — Web-based school inventory and asset management system built with Vue 3, Laravel, MySQL, and Supabase.
 - **[PakeAja](https://pakeaja.vercel.app)** — Cross-platform mobile wardrobe management app built with Flutter, Dart, Riverpod, and Firebase.
 - **[Explore Pesisir Barat](https://explore-pesisir-barat.vercel.app)** — Tourism web portal showcasing destinations in Pesisir Barat.
 - **Sistem Informasi Desa Khepong Jaya** — Dynamic village information system built with Next.js App Router and Supabase.
 - **SIGAPIN** — Disaster mitigation app concept & UI/UX prototype (Finalist, INNOVATION 4 FORCE 2026).
 
----
+<br />
 
-### 📊 GitHub Stats
+<!-- Footer Salju Animasi -->
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aditiya0805&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditiya0805&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="./snow-footer.svg" width="100%" alt="Christmas Footer" />
 </div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditiya0805&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<!-- Grafik Aktivitas Kontribusi -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditiya0805&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-</div>
-
-<!-- Footer Wave Animasi -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=120&section=footer" width="100%" />
