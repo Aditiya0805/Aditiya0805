@@ -1,18 +1,23 @@
+<!-- Header Wave Animasi -->
 <div align="center">
-  <h1>Hi, I'm Aditiya Pratama 👋</h1>
-  <h3>UI/UX Designer & Software Engineer | Informatics Student</h3>
-  <p>
-    Building clean, functional web & mobile applications from Bandar Lampung, Indonesia 🇮🇩
-  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Aditiya%20Pratama&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=UI/UX%20Designer%20%E2%80%A2%20Software%20Engineer&descAlignY=58&descSize=20" width="100%" />
+</div>
 
-  <p>
-    <a href="https://aditiya-pratama.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-aditiya--pratama.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="mailto:adityapratama2292@gmail.com">
-      <img src="https://img.shields.io/badge/Email-adityapratama2292@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+<!-- Typing Animation -->
+<div align="center">
+  <a href="https://github.com/Aditiya0805">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Aditiya+Pratama+%F0%9F%91%8B;UI%2FUX+Designer+%26+Full-Stack+Developer;Building+Web+%26+Mobile+Apps+from+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Informatics+Student+%7C+Open+to+Collaborate!" alt="Typing SVG" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://aditiya-pratama.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-aditiya--pratama.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:adityapratama2292@gmail.com">
+    <img src="https://img.shields.io/badge/Email-adityapratama2292@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Aditiya0805&style=for-the-badge&color=0ea5e9" alt="Profile Views" />
 </div>
 
 ---
@@ -79,8 +84,10 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aditiya0805&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
----
-
+<!-- Grafik Aktivitas Kontribusi -->
 <div align="center">
-  <sub>Thanks for visiting! Feel free to explore my repositories or reach out for a chat.</sub>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditiya0805&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </div>
+
+<!-- Footer Wave Animasi -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=120&section=footer" width="100%" />
