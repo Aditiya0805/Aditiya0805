@@ -6,7 +6,7 @@
 <!-- Typing Animation -->
 <div align="center">
   <a href="https://github.com/Aditiya0805">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE68A&center=true&vCenter=true&width=650&lines=Merry+Christmas+%26+Happy+Coding!+%F0%9F%8E%84;Hi+there!+I'm+Aditiya+Pratama+%E2%9D%84%EF%B8%8F;UI%2FUX+Designer+%26+Full-Stack+Developer;Building+Web+%26+Mobile+Apps+from+Indonesia" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FDE68A&center=true&vCenter=true&width=700&lines=Merry+Christmas+%26+Happy+Coding!+%F0%9F%8E%84;Hi+there!+I'm+Aditiya+Pratama+%E2%9D%84%EF%B8%8F;Software+Developer+at+Program+Aksara+Kemendikti;UI%2FUX+Designer+%26+Full-Stack+Developer;Building+Web+%26+Mobile+Apps+from+Indonesia" alt="Typing SVG" />
   </a>
 </div>
 
@@ -22,6 +22,7 @@
 ---
 
 ### 🎄 About Me
+- 💻 Currently working as a **Software Developer** at **Program Aksara Kemendikti**.
 - 🎓 Undergraduate Informatics student based in **Bandar Lampung, Indonesia**.
 - 🎨 Focused on **UI/UX Design** (Figma, interactive prototyping) and **Full-Stack Web & Mobile Development**.
 - 🏆 Finalist at **INNOVATION 4 FORCE 2026** (UI/UX Competition) with **Sigapin**.
@@ -51,6 +52,7 @@
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/TiDB-DC2626?style=flat-square" alt="TiDB" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 </p>
@@ -60,12 +62,13 @@
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Helipod-0F172A?style=flat-square" alt="Helipod" />
 </p>
 
 ---
 
 ### 🎁 Featured Projects
-- **[Inventra](https://inventrama.my.id)** — Web-based school inventory and asset management system built with Vue 3, Laravel, MySQL, and Supabase.
+- **[Inventra](https://inventrama.my.id)** — Web-based school inventory and asset management system built with Vue 3, Laravel, MySQL, and TiDB Cloud, deployed on Helipod.
 - **[PakeAja](https://pakeaja.vercel.app)** — Cross-platform mobile wardrobe management app built with Flutter, Dart, Riverpod, and Firebase.
 - **[Explore Pesisir Barat](https://explore-pesisir-barat.vercel.app)** — Tourism web portal showcasing destinations in Pesisir Barat.
 - **Sistem Informasi Desa Khepong Jaya** — Dynamic village information system built with Next.js App Router and Supabase.
